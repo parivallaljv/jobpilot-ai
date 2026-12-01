@@ -1,5 +1,6 @@
 import asyncio
 import logging
+import os
 from contextlib import AsyncExitStack, asynccontextmanager
 
 from fastapi import FastAPI
@@ -28,7 +29,10 @@ def _resync_vectors() -> None:
 async def lifespan(app: FastAPI):
     assert_safe_for_production()
     Base.metadata.create_all(engine)  # Alembic deferred: single-user app, schema still settling
-    asyncio.create_task(asyncio.to_thread(_resync_vectors))  # background: must not delay startup
+    if os.environ.get("AWS_LAMBDA_FUNCTION_NAME"):
+        await asyncio.to_thread(_resync_vectors)  # Lambda freezes background work between requests
+    else:
+        asyncio.create_task(asyncio.to_thread(_resync_vectors))  # background: must not delay startup
     async with AsyncExitStack() as stack:
         app.state.chat_graph = None
         try:  # chat is optional: the rest of the API must still start if MCP/LLM is unavailable
