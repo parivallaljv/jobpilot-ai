@@ -21,6 +21,8 @@ class Settings(BaseSettings):
     # automation
     scheduler_enabled: bool = False
     max_analyze_per_run: int = 5
+    llm_fast_thinking_budget: int = 0
+    llm_timeout_s: int = 150
     telegram_bot_token: str = ""
     telegram_chat_id: str = ""
     # USD per 1M tokens for cost estimates (set from your provider's price sheet; 0 = unknown)
