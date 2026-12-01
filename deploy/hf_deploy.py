@@ -1,6 +1,6 @@
 """Deploy the backend to a Hugging Face Docker Space (free, no card).
 
-Usage: HF_TOKEN=... DATABASE_URL=... GOOGLE_API_KEY=... APP_PASSWORD=... [CORS_ORIGINS=...] \
+Usage: HF_TOKEN=... DATABASE_URL=... GOOGLE_API_KEY=... APP_PASSWORD=... \
        python deploy/hf_deploy.py [space-name]
 Secrets are read from the environment and sent to the Space settings; they never touch git.
 """
@@ -17,7 +17,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 API = "https://huggingface.co/api"
-SECRET_KEYS = ["DATABASE_URL", "GOOGLE_API_KEY", "APP_PASSWORD", "CORS_ORIGINS"]
+SECRET_KEYS = ["DATABASE_URL", "GOOGLE_API_KEY", "APP_PASSWORD"]
+# CORS_ORIGINS is set after the frontend exists (a localhost value from .env is not deployable).
 
 
 def call(token: str, path: str, body: dict | None = None) -> dict:
@@ -35,7 +36,28 @@ def call(token: str, path: str, body: dict | None = None) -> dict:
         sys.exit(f"HF API {path} failed: {e.code} {e.read().decode()[:200]}")
 
 
+def load_dotenv() -> None:
+    """Fill missing env vars from .env (the shell wins). Local-only values are not deployed."""
+    f = ROOT / ".env"
+    for line in f.read_text().splitlines() if f.exists() else []:
+        k, sep, v = line.partition("=")
+        if sep and k.strip() and not line.lstrip().startswith("#"):
+            os.environ.setdefault(k.strip(), v.strip().strip("\"'"))
+
+
+def driver_url(url: str) -> str:
+    """The app uses psycopg 3; Neon hands out plain postgresql:// URLs."""
+    for prefix in ("postgresql://", "postgres://"):
+        if url.startswith(prefix):
+            return "postgresql+psycopg://" + url[len(prefix):]
+    return url
+
+
 def main() -> None:
+    load_dotenv()
+    os.environ["DATABASE_URL"] = driver_url(os.environ.get("DATABASE_URL", ""))
+    if os.environ.get("APP_PASSWORD", "change-me").startswith("change-me") or len(os.environ["APP_PASSWORD"]) < 12:
+        sys.exit("APP_PASSWORD must be a strong value (12+ chars, not the placeholder)")
     token = os.environ.get("HF_TOKEN") or sys.exit("HF_TOKEN is required")
     missing = [k for k in ("DATABASE_URL", "GOOGLE_API_KEY", "APP_PASSWORD") if not os.environ.get(k)]
     if missing:
@@ -45,7 +67,7 @@ def main() -> None:
     space = f"{user}/{name}"
 
     call(token, "/repos/create", {"type": "space", "name": name, "sdk": "docker", "private": False})
-    values = {"ENVIRONMENT": "production", "JWT_SECRET": os.environ.get("JWT_SECRET") or secrets.token_urlsafe(48),
+    values = {"ENVIRONMENT": "production", "JWT_SECRET": secrets.token_urlsafe(48),
               "SCHEDULER_ENABLED": "false"}
     values.update({k: os.environ[k] for k in SECRET_KEYS if os.environ.get(k)})
     for k, v in values.items():
