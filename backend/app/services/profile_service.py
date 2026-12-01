@@ -59,6 +59,16 @@ def reindex(p: UserProfile) -> None:
         log.exception("profile reindex failed")
 
 
+def resync_vectors(db: Session) -> int:
+    """Rebuild the vector store from Postgres. Free hosts have an ephemeral disk, so Chroma can come up empty."""
+    n = 0
+    for p in db.scalars(select(UserProfile)):
+        if p.data:
+            reindex(p)
+            n += 1
+    return n
+
+
 def _apply_data(p: UserProfile, data: ProfileData) -> None:
     p.data = data.model_dump()
     p.skills = data.skills

@@ -79,3 +79,17 @@ def test_real_pdf_without_text_rejected():
     w.write(buf)
     with pytest.raises(svc.ResumeError):
         svc.extract_pdf_text(buf.getvalue())
+
+
+def test_resync_rebuilds_empty_vector_store(client):
+    from app.ai import rag
+
+    pdf = io.BytesIO()
+    w = PdfWriter(); w.add_blank_page(100, 100); w.write(pdf)
+    client.post("/profile/resume", files={"file": ("r.pdf", pdf.getvalue(), "application/pdf")})
+    col = rag._collection()
+    col.delete(ids=col.get()["ids"])  # simulate ephemeral disk wipe on a free host
+    assert col.count() == 0
+    sess = next(app.dependency_overrides[get_db]())
+    assert svc.resync_vectors(sess) == 1
+    assert rag._collection().count() > 0

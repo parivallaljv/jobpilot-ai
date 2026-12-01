@@ -1,3 +1,4 @@
+import asyncio
 import logging
 from contextlib import AsyncExitStack, asynccontextmanager
 
@@ -12,10 +13,22 @@ from app.db import Base, engine
 log = logging.getLogger("jobpilot")
 
 
+def _resync_vectors() -> None:
+    try:
+        from app.db import SessionLocal
+        from app.services.profile_service import resync_vectors
+
+        with SessionLocal() as db:
+            log.info("vector store synced for %d profile(s)", resync_vectors(db))
+    except Exception:
+        log.exception("vector resync failed")
+
+
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     assert_safe_for_production()
     Base.metadata.create_all(engine)  # Alembic deferred: single-user app, schema still settling
+    asyncio.create_task(asyncio.to_thread(_resync_vectors))  # background: must not delay startup
     async with AsyncExitStack() as stack:
         app.state.chat_graph = None
         try:  # chat is optional: the rest of the API must still start if MCP/LLM is unavailable
