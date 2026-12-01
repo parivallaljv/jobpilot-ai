@@ -55,5 +55,5 @@ Manual JD paste, URL import (SSRF-guarded), and Remotive's public API (remote jo
 No LinkedIn scraping. Add sources under `backend/app/sources/`.
 
 ## Deploy
-Free tier: backend on Render free web service (`render.yaml`, Dockerfile), Postgres on Neon (free, set `DATABASE_URL`), frontend on Vercel (root `frontend`, env `NEXT_PUBLIC_API_URL`). The free instance sleeps when idle and its disk is ephemeral, so the vector store is rebuilt from Postgres at startup. The scheduler is off there.
+Free tier: backend on a Hugging Face Docker Space (`python deploy/hf_deploy.py`, needs `HF_TOKEN`, `DATABASE_URL`, `GOOGLE_API_KEY`, `APP_PASSWORD`), Postgres on Neon (free), frontend on Vercel (root `frontend`, env `NEXT_PUBLIC_API_URL`). The Space sleeps when idle and its disk is ephemeral, so the vector store is rebuilt from Postgres at startup. The scheduler is off there; call `POST /automation/run` from an external cron.
 Set `SCHEDULER_ENABLED=true` for twice-daily discovery, follow-up reminders and Telegram digests (`TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`).
