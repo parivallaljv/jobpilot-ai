@@ -1,0 +1,789 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Senior Backend Engineer — JobPilot AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="83af867a4a0d3b1d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#146C2E',
+        'on-success': '#FFFFFF',
+        'success-container': '#D1F7DC',
+        'on-success-container': '#0B461B',
+        'warning': '#8A4B00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFE8CC',
+        'on-warning-container': '#572E00',
+        'info': '#1E40AF',
+        'on-info': '#FFFFFF',
+        'info-container': '#DDE1FF',
+        'on-info-container': '#001453',
+        'light-primary': '#00288E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E40AF',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#525C87',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C3CCFE',
+        'light-on-secondary-container': '#242E56',
+        'light-tertiary': '#611E00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#872D00',
+        'light-on-tertiary-container': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF8FF',
+        'light-on-background': '#1A1B22',
+        'light-surface': '#FBF8FF',
+        'light-surface-dim': '#DAD9E3',
+        'light-surface-bright': '#FBF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F2FC',
+        'light-surface-container': '#EEEDF7',
+        'light-surface-container-high': '#E8E7F1',
+        'light-surface-container-highest': '#E3E1EB',
+        'light-on-surface': '#1A1B22',
+        'light-surface-variant': '#E1E1F2',
+        'light-on-surface-variant': '#444653',
+        'light-outline': '#757684',
+        'light-outline-variant': '#C4C5D5',
+        'light-inverse-surface': '#2F3037',
+        'light-inverse-on-surface': '#F1F0FA',
+        'light-inverse-primary': '#B8C4FF',
+        'dark-primary': '#B8C4FF',
+        'dark-on-primary': '#002584',
+        'dark-primary-container': '#1E40AF',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#BBC4F6',
+        'dark-on-secondary': '#242E56',
+        'dark-secondary-container': '#3B446E',
+        'dark-on-secondary-container': '#DDE1FF',
+        'dark-tertiary': '#FFB59A',
+        'dark-on-tertiary': '#5A1B00',
+        'dark-tertiary-container': '#872D00',
+        'dark-on-tertiary-container': '#FFFFFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#12131A',
+        'dark-on-background': '#E3E1EB',
+        'dark-surface': '#12131A',
+        'dark-surface-dim': '#12131A',
+        'dark-surface-bright': '#383940',
+        'dark-surface-container-lowest': '#0D0E14',
+        'dark-surface-container-low': '#1A1B22',
+        'dark-surface-container': '#1E1F26',
+        'dark-surface-container-high': '#282A31',
+        'dark-surface-container-highest': '#33343C',
+        'dark-on-surface': '#E3E1EB',
+        'dark-surface-variant': '#444653',
+        'dark-on-surface-variant': '#C4C5D5',
+        'dark-outline': '#8E909F',
+        'dark-outline-variant': '#444653',
+        'dark-inverse-surface': '#E3E1EB',
+        'dark-inverse-on-surface': '#2F3037',
+        'dark-inverse-primary': '#3755C3',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Afacad Flux"', 'sans-serif'],
+        'headline': ['"Afacad Flux"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@500;600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <!-- Persistent App Shell Sidebar -->
+    <aside class="lg:w-60 shrink-0 lg:min-h-screen bg-light-surface-container-low border-b lg:border-b-0 lg:border-r border-light-outline-variant flex flex-col justify-between p-gutter-md">
+      <div class="flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between lg:justify-start gap-gutter-sm px-gutter-sm py-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded bg-light-primary text-light-on-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">explore</span>
+            </span>
+            <div class="flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">JobPilot AI</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Personal copilot</span>
+            </div>
+          </div>
+          <button type="button" id="mobile-nav-toggle" aria-label="Toggle navigation" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+        </div>
+
+        <nav id="primary-nav" aria-label="Primary navigation" class="hidden lg:flex flex-col gap-gutter-xs">
+          <a href="#dashboard" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Dashboard</span>
+          </a>
+          <a href="#jobs" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded bg-light-primary-container text-light-on-primary-container transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">work</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Jobs</span>
+          </a>
+          <a href="#applications" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">view_kanban</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Applications</span>
+          </a>
+          <a href="#assistant" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">forum</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">AI Assistant</span>
+          </a>
+          <a href="#profile" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Profile</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="hidden lg:flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+        <div class="flex items-center justify-between px-gutter-sm">
+          <div class="flex flex-col">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Alex Rivera</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Profile v2 · Resume ingested</span>
+          </div>
+        </div>
+        <button type="button" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-xs rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Sign out</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- Contextual Top Bar -->
+      <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-gutter-lg py-gutter-md">
+        <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <a href="#jobs" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Back to Jobs</span>
+            </a>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Jobs / Northstar Labs</span>
+          </div>
+
+          <div class="flex items-center gap-gutter-sm">
+            <a href="#applications" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-info-container text-on-info-container hover:opacity-90 transition-opacity duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">bookmark</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Shortlisted</span>
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <main class="flex-1 px-gutter-lg py-gutter-lg">
+        <div class="max-w-6xl mx-auto flex flex-col gap-gutter-xl">
+          <!-- 1. Job Header & Primary Actions -->
+          <section aria-labelledby="job-title" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-lg">
+            <div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Priority match</span>
+                  </span>
+                  <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Hybrid</span>
+                  </span>
+                  <a href="https://remotive.com/remote-jobs/software-dev/senior-backend-engineer" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full border border-light-outline-variant text-light-primary hover:bg-light-surface-container-low">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">via Remotive</span>
+                    <span class="material-symbols-outlined text-label-md" aria-hidden="true">open_in_new</span>
+                  </a>
+                </div>
+
+                <h1 id="job-title" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface text-balance">
+                  Senior Backend Engineer (AI Platform)
+                </h1>
+
+                <div class="flex flex-wrap items-center gap-x-gutter-md gap-y-gutter-xs text-light-on-surface-variant">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Northstar Labs</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md">San Francisco, CA</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md tabular-nums">$175,000+ / yr</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md tabular-nums">5+ years experience</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm tabular-nums">Discovered Nov 28, 2026</span>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-gutter-sm shrink-0">
+                <!-- COMPONENT: button-secondary -->
+                <button id="btn-reanalyze" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change disabled:bg-light-surface-container-high disabled:text-light-on-surface-variant disabled:cursor-not-allowed">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">refresh</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Re-check match</span>
+                </button>
+
+                <!-- COMPONENT: button-with-icon -->
+                <button id="btn-prepare" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change disabled:bg-light-surface-container-high disabled:text-light-on-surface-variant disabled:cursor-not-allowed">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">auto_awesome</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Prepare application</span>
+                </button>
+              </div>
+            </div>
+
+            <div id="ai-progress-notice" class="hidden items-center gap-gutter-sm p-gutter-sm rounded bg-info-container text-on-info-container">
+              <span class="material-symbols-outlined text-title-md animate-spin" aria-hidden="true">progress_activity</span>
+              <span id="ai-progress-text" data-design-text-token="body-md" class="font-body text-body-md">Running AI analysis (10–120 s). You can keep navigating while this finishes.</span>
+            </div>
+          </section>
+
+          <!-- 2. Match Analysis Section -->
+          <section aria-labelledby="analysis-heading" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+            <!-- Left: Score, Explanation & Skills -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-lg">
+              <header class="flex flex-wrap items-start justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h2 id="analysis-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Match analysis</h2>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-balance">Code-computed score · AI explanation</p>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant shrink-0">
+                    <span class="material-symbols-outlined text-label-md" aria-hidden="true">history</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Cached (v2)</span>
+                  </span>
+                  <button id="btn-force-analysis" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change shrink-0">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Force refresh</span>
+                  </button>
+                </div>
+              </header>
+
+              <div class="flex flex-col sm:flex-row sm:items-center gap-gutter-lg p-gutter-md rounded-md bg-light-surface-container-low">
+                <div class="flex items-center gap-gutter-xs shrink-0">
+                  <span data-design-text-token="display-lg" class="font-headline text-display-lg text-light-primary tabular-nums">88</span>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface-variant tabular-nums">/ 100</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty max-w-prose">
+                  Your 6 years of Python, FastAPI, and PostgreSQL production work align closely with Northstar Labs&#39; core API platform. Your LLM evaluation pipeline experience covers their AI orchestration needs; only Terraform and Kubernetes infrastructure ownership are missing from your current profile.
+                </p>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Matched skills (6)</h3>
+                  <div class="flex flex-wrap gap-gutter-xs">
+                    <span data-component-id="chip-matched" data-component-type="chip" data-component-variant="action" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container">
+                      <span class="material-symbols-outlined text-label-md" aria-hidden="true">check_circle</span>
+                      <span data-design-text-token="label-md" class="font-label text-label-md">Python</span>
+                    </span>
+                    <span data-component-id="chip-matched" data-component-type="chip" data-component-variant="action" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container">
+                      <span class="material-symbols-outlined text-label-md" aria-hidden="true">check_circle</span>
+                      <span data-design-text-token="label-md" class="font-label text-label-md">FastAPI</span>
+                    </span>
+                    <span data-component-id="chip-matched" data-component-type="chip" data-component-variant="action" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container">
+                      <span class="material-symbols-outlined text-label-md" aria-hidden="true">check_circle</span>
+                      <span data-design-text-token="label-md" class="font-label text-label-md">PostgreSQL</span>
+                    </span>
+                    <span data-component-id="chip-matched" data-component-type="chip" data-component-variant="action" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container">
+                      <span class="material-symbols-outlined text-label-md" aria-hidden="true">check_circle</span>
+                      <span data-design-text-token="label-md" class="font-label text-label-md">Docker</span>
+                    </span>
+                    <span data-component-id="chip-matched" data-component-type="chip" data-component-variant="action" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container">
+                      <span class="material-symbols-outlined text-label-md" aria-hidden="true">check_circle</span>
+                      <span data-design-text-token="label-md" class="font-label text-label-md">LLM Evaluation</span>
+                    </span>
+                    <span data-component-id="chip-matched" data-component-type="chip" data-component-variant="action" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container">
+                      <span class="material-symbols-outlined text-label-md" aria-hidden="true">check_circle</span>
+                      <span data-design-text-token="label-md" class="font-label text-label-md">Redis</span>
+                    </span>
+                  </div>
+                </div>
+
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Missing skills (2)</h3>
+                    <a href="#skills-to-learn" class="text-light-primary hover:underline shrink-0">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm">Skills to learn</span>
+                    </a>
+                  </div>
+                  <div class="flex flex-wrap gap-gutter-xs">
+                    <span data-component-id="chip-missing" data-component-type="chip" data-component-variant="action" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container">
+                      <span class="material-symbols-outlined text-label-md" aria-hidden="true">cancel</span>
+                      <span data-design-text-token="label-md" class="font-label text-label-md">Terraform</span>
+                    </span>
+                    <span data-component-id="chip-missing" data-component-type="chip" data-component-variant="action" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container">
+                      <span class="material-symbols-outlined text-label-md" aria-hidden="true">cancel</span>
+                      <span data-design-text-token="label-md" class="font-label text-label-md">Kubernetes</span>
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Right: 6-bar Score Breakdown -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="lg:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Score breakdown</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Deterministic weights across six criteria</p>
+              </header>
+
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Skills</span>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">34 / 40</span>
+                  </div>
+                  <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+                    <div class="h-full rounded-full bg-light-primary" style="width: 85%"></div>
+                  </div>
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Experience</span>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">18 / 20</span>
+                  </div>
+                  <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+                    <div class="h-full rounded-full bg-light-primary" style="width: 90%"></div>
+                  </div>
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Role</span>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">14 / 15</span>
+                  </div>
+                  <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+                    <div class="h-full rounded-full bg-light-primary" style="width: 93%"></div>
+                  </div>
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Location &amp; work mode</span>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">10 / 10</span>
+                  </div>
+                  <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+                    <div class="h-full rounded-full bg-light-primary" style="width: 100%"></div>
+                  </div>
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Responsibilities</span>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">8 / 10</span>
+                  </div>
+                  <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+                    <div class="h-full rounded-full bg-light-primary" style="width: 80%"></div>
+                  </div>
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Preferred</span>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">4 / 5</span>
+                  </div>
+                  <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+                    <div class="h-full rounded-full bg-light-primary" style="width: 80%"></div>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </section>
+
+          <!-- Collapsible Full Job Description -->
+          <section aria-label="Full job description">
+            <details class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md">
+              <summary class="flex items-center justify-between gap-gutter-sm cursor-pointer list-none">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-title-md text-light-on-surface-variant shrink-0" aria-hidden="true">description</span>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Job description</span>
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary shrink-0">Expand</span>
+              </summary>
+              <div class="mt-gutter-md pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-sm max-w-prose">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+                  Northstar Labs is hiring a Senior Backend Engineer to own our multi-tenant Python/FastAPI inference gateway, PostgreSQL evaluation store, and Redis job queues. You will partner with applied ML researchers to ship reliable evaluation pipelines and low-latency APIs.
+                </p>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+                  Requirements: 5+ years building production Python services, deep PostgreSQL query tuning, Docker containerization, and experience instrumenting LLM workflows. Infrastructure-as-code with Terraform and Kubernetes is a strong plus.
+                </p>
+              </div>
+            </details>
+          </section>
+
+          <!-- 3. Application Drafts (Fact-checked) -->
+          <section aria-labelledby="drafts-heading">
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-lg">
+              <header class="flex flex-wrap items-start justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex flex-wrap items-center gap-gutter-sm">
+                    <h2 id="drafts-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Application drafts</h2>
+                    <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-info-container text-on-info-container">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm">AI draft</span>
+                    </span>
+                    <span id="approval-pill" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm">Needs your review</span>
+                    </span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                    Generated against profile v2. Drafts are never submitted automatically—copy them out when ready.
+                  </p>
+                </div>
+              </header>
+
+              <!-- Fact-check Warning Banner -->
+              <!-- COMPONENT: banner-warning -->
+              <div id="fact-check-banner" role="region" aria-label="Fact-check warning banner" data-component-id="banner-warning" data-component-type="banner" data-component-variant="warning" class="flex items-start gap-gutter-md p-gutter-md rounded-md bg-warning-container text-on-warning-container border border-warning">
+                <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">warning</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md">Fact-check warnings (approval blocked)</h3>
+                  <ul class="list-disc pl-gutter-md flex flex-col gap-gutter-xs">
+                    <li data-design-text-token="body-md" class="font-body text-body-md">Claims skill not in profile: <strong class="font-semibold">Terraform</strong> (detected in cover letter paragraph 2).</li>
+                  </ul>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm">Regenerate drafts or add verified experience to your profile before approving.</p>
+                </div>
+              </div>
+
+              <!-- Draft Sections Tabs -->
+              <!-- COMPONENT: tabs-horizontal -->
+              <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="flex flex-col gap-gutter-md">
+                <div role="tablist" aria-label="Application draft sections" class="flex flex-wrap items-center gap-gutter-xs border-b border-light-outline-variant">
+                  <button role="tab" id="tab-summary" aria-selected="true" aria-controls="panel-summary" tabindex="0" class="draft-tab px-gutter-md py-gutter-sm border-b-2 border-light-primary text-light-primary transition-colors duration-state-change ease-state-change">
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg">Tailored summary</span>
+                  </button>
+                  <button role="tab" id="tab-bullets" aria-selected="false" aria-controls="panel-bullets" tabindex="-1" class="draft-tab px-gutter-md py-gutter-sm border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg">Resume bullets</span>
+                  </button>
+                  <button role="tab" id="tab-cover" aria-selected="false" aria-controls="panel-cover" tabindex="-1" class="draft-tab px-gutter-md py-gutter-sm border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg">Cover letter</span>
+                  </button>
+                  <button role="tab" id="tab-recruiter" aria-selected="false" aria-controls="panel-recruiter" tabindex="-1" class="draft-tab px-gutter-md py-gutter-sm border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg">Recruiter message</span>
+                  </button>
+                </div>
+
+                <!-- Panel 1: Tailored summary -->
+                <div role="tabpanel" id="panel-summary" aria-labelledby="tab-summary" tabindex="0" class="draft-panel p-gutter-md rounded-md bg-light-surface-container-low flex flex-col gap-gutter-md">
+                  <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">AI-generated summary · Review before copying</span>
+                    <button type="button" data-copy-target="copy-summary" class="copy-btn shrink-0 inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container">
+                      <span class="material-symbols-outlined text-label-lg" aria-hidden="true">content_copy</span>
+                      <span data-design-text-token="label-md" class="font-label text-label-md">Copy</span>
+                    </button>
+                  </div>
+                  <p id="copy-summary" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty max-w-prose">
+                    Senior backend engineer with 6 years of production Python and FastAPI experience building low-latency API gateways, PostgreSQL-backed evaluation stores, and Redis job queues for AI workflows. Proven track record shipping reliable LLM evaluation pipelines and partnering with applied ML teams.
+                  </p>
+                </div>
+
+                <!-- Panel 2: Resume bullets -->
+                <div role="tabpanel" id="panel-bullets" aria-labelledby="tab-bullets" tabindex="0" hidden class="draft-panel p-gutter-md rounded-md bg-light-surface-container-low flex flex-col gap-gutter-md">
+                  <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Tailored resume bullets · Review before copying</span>
+                    <button type="button" data-copy-target="copy-bullets" class="copy-btn shrink-0 inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container">
+                      <span class="material-symbols-outlined text-label-lg" aria-hidden="true">content_copy</span>
+                      <span data-design-text-token="label-md" class="font-label text-label-md">Copy</span>
+                    </button>
+                  </div>
+                  <ul id="copy-bullets" class="list-disc pl-gutter-md flex flex-col gap-gutter-sm max-w-prose">
+                    <li data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Architected a multi-tenant FastAPI inference gateway handling 1,400 req/s with Redis-backed rate limiting and structured telemetry.</li>
+                    <li data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Designed PostgreSQL evaluation schemas and indexing strategies that cut p95 query latency from 420 ms to 48 ms.</li>
+                    <li data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Containerized Python microservices with Docker and automated regression benchmarks for LLM prompt releases.</li>
+                  </ul>
+                </div>
+
+                <!-- Panel 3: Cover letter -->
+                <div role="tabpanel" id="panel-cover" aria-labelledby="tab-cover" tabindex="0" hidden class="draft-panel p-gutter-md rounded-md bg-light-surface-container-low flex flex-col gap-gutter-md">
+                  <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Cover letter draft · Contains 1 fact-check warning</span>
+                    <button type="button" data-copy-target="copy-cover" class="copy-btn shrink-0 inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container">
+                      <span class="material-symbols-outlined text-label-lg" aria-hidden="true">content_copy</span>
+                      <span data-design-text-token="label-md" class="font-label text-label-md">Copy</span>
+                    </button>
+                  </div>
+                  <div id="copy-cover" class="flex flex-col gap-gutter-sm max-w-prose">
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+                      Dear Northstar Labs hiring team,
+                    </p>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+                      I am excited to apply for the Senior Backend Engineer (AI Platform) role. Over the past six years, I have built high-throughput Python and FastAPI services backed by PostgreSQL and Redis, with a recent focus on deterministic LLM evaluation pipelines.
+                    </p>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+                      In my current role, I led the migration of our inference gateway to containerized Docker services and provisioned cloud environments with Terraform to keep deployments reproducible.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Panel 4: Recruiter message -->
+                <div role="tabpanel" id="panel-recruiter" aria-labelledby="tab-recruiter" tabindex="0" hidden class="draft-panel p-gutter-md rounded-md bg-light-surface-container-low flex flex-col gap-gutter-md">
+                  <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Recruiter outreach · Review before copying</span>
+                    <button type="button" data-copy-target="copy-recruiter" class="copy-btn shrink-0 inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container">
+                      <span class="material-symbols-outlined text-label-lg" aria-hidden="true">content_copy</span>
+                      <span data-design-text-token="label-md" class="font-label text-label-md">Copy</span>
+                    </button>
+                  </div>
+                  <p id="copy-recruiter" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty max-w-prose">
+                    Hi there — I noticed Northstar Labs is hiring a Senior Backend Engineer for the AI Platform team. I have 6 years of Python, FastAPI, and PostgreSQL experience, including building LLM evaluation pipelines, and just submitted my application. Would love to connect if my background fits what the team needs.
+                  </p>
+                </div>
+              </div>
+
+              <footer class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                  Approve is disabled while fact-check warnings remain.
+                </span>
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <button id="btn-regenerate" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">autorenew</span>
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg">Regenerate drafts</span>
+                  </button>
+
+                  <button id="btn-approve" data-component-id="button-primary-disabled" data-component-type="button" data-component-variant="primary" type="button" disabled class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-high text-light-on-surface-variant cursor-not-allowed">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">verified</span>
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg">Approve drafts</span>
+                  </button>
+                </div>
+              </footer>
+            </article>
+          </section>
+
+          <!-- 4. Interview Questions & Practice -->
+          <section aria-labelledby="practice-heading" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+            <!-- Left: Categorized Interview Questions -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="lg:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <header class="flex flex-col gap-gutter-xs">
+                <h2 id="practice-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Interview prep bank</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">25 tailored questions across 5 categories</p>
+              </header>
+
+              <div class="flex flex-wrap gap-gutter-xs">
+                <button type="button" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary">
+                  <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">Technical (10)</span>
+                </button>
+                <button type="button" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant hover:text-light-on-surface">
+                  <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">Resume-based (5)</span>
+                </button>
+                <button type="button" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant hover:text-light-on-surface">
+                  <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">JD-based (5)</span>
+                </button>
+                <button type="button" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant hover:text-light-on-surface">
+                  <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">System design (3)</span>
+                </button>
+                <button type="button" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant hover:text-light-on-surface">
+                  <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">Scenario (2)</span>
+                </button>
+              </div>
+
+              <ol class="flex flex-col gap-gutter-sm">
+                <li class="p-gutter-sm rounded bg-light-surface-container-low border border-light-primary">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">1. How would you prevent Redis queue backpressure from starving FastAPI worker threads?</span>
+                </li>
+                <li class="p-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">2. Explain how you index JSONB columns in PostgreSQL for high-cardinality evaluation metadata.</span>
+                </li>
+                <li class="p-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">3. What strategies do you use to keep LLM evaluation scores deterministic across model upgrades?</span>
+                </li>
+              </ol>
+            </article>
+
+            <!-- Right: Interactive Practice Session -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <header class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Interview practice</h3>
+                  <span id="practice-meta" data-design-text-token="label-md" class="font-label text-label-md text-light-primary tabular-nums">Question 1 of 25 · Technical</span>
+                </div>
+                <button id="btn-next-question" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Next question</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </header>
+
+              <p id="practice-question" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface text-pretty">
+                How would you prevent Redis queue backpressure from starving FastAPI worker threads during a sudden spike in evaluation jobs?
+              </p>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="practice-answer" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Your answer</label>
+                <textarea id="practice-answer" rows="4" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md p-gutter-sm focus:border-light-primary focus:ring-1 focus:ring-light-primary" placeholder="Outline your approach (async queues, bounded semaphores, dead-letter queues, backpressure signals)...">I would separate the FastAPI request-handling workers from background queue consumers, enforce bounded concurrency with an asyncio Semaphore, and return 429 Too Many Requests with a Retry-After header when Redis queue depth exceeds a configured threshold.</textarea>
+              </div>
+
+              <div class="flex items-center justify-end gap-gutter-sm">
+                <button id="btn-evaluate" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Evaluate answer</span>
+                </button>
+              </div>
+
+              <!-- Evaluation Feedback -->
+              <div id="practice-feedback" class="p-gutter-md rounded-md bg-light-surface-container-low flex flex-col gap-gutter-md border-t border-light-outline-variant">
+                <div class="flex items-center justify-between gap-gutter-md">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Evaluation feedback</span>
+                  <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container">
+                    <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">8 / 10</span>
+                  </span>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h4 data-design-text-token="label-md" class="font-label text-label-md text-success">Strengths</h4>
+                    <ul class="list-disc pl-gutter-md flex flex-col gap-gutter-xs">
+                      <li data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Correctly decouples API workers from queue consumers.</li>
+                      <li data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Uses explicit 429 + Retry-After backpressure.</li>
+                    </ul>
+                  </div>
+
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h4 data-design-text-token="label-md" class="font-label text-label-md text-warning">Improvements</h4>
+                    <ul class="list-disc pl-gutter-md flex flex-col gap-gutter-xs">
+                      <li data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Mention Redis connection pool limits and timeouts.</li>
+                      <li data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Cover dead-letter queue handling for failed tasks.</li>
+                    </ul>
+                  </div>
+
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h4 data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Ideal key points</h4>
+                    <ul class="list-disc pl-gutter-md flex flex-col gap-gutter-xs">
+                      <li data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Separate worker pools, bounded queue depth, circuit breaker.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var navToggle = document.getElementById('mobile-nav-toggle');
+      var primaryNav = document.getElementById('primary-nav');
+      if (navToggle && primaryNav) {
+        navToggle.addEventListener('click', function () {
+          primaryNav.classList.toggle('hidden');
+          primaryNav.classList.toggle('flex');
+        });
+      }
+
+      var tabs = document.querySelectorAll('.draft-tab');
+      var panels = document.querySelectorAll('.draft-panel');
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var targetId = tab.getAttribute('aria-controls');
+          tabs.forEach(function (t) {
+            t.setAttribute('aria-selected', 'false');
+            t.setAttribute('tabindex', '-1');
+            t.classList.remove('border-light-primary', 'text-light-primary');
+            t.classList.add('border-transparent', 'text-light-on-surface-variant');
+          });
+          panels.forEach(function (p) {
+            p.setAttribute('hidden', '');
+          });
+          tab.setAttribute('aria-selected', 'true');
+          tab.setAttribute('tabindex', '0');
+          tab.classList.add('border-light-primary', 'text-light-primary');
+          tab.classList.remove('border-transparent', 'text-light-on-surface-variant');
+          var activePanel = document.getElementById(targetId);
+          if (activePanel) activePanel.removeAttribute('hidden');
+        });
+      });
+
+      document.querySelectorAll('.copy-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var label = btn.querySelector('[data-design-text-token]');
+          var original = label ? label.textContent : '';
+          if (label) label.textContent = 'Copied';
+          setTimeout(function () {
+            if (label) label.textContent = original;
+          }, 1500);
+        });
+      });
+
+      var progressNotice = document.getElementById('ai-progress-notice');
+      var progressText = document.getElementById('ai-progress-text');
+      function simulateAiAction(button, message) {
+        if (!button || !progressNotice) return;
+        button.disabled = true;
+        progressNotice.classList.remove('hidden');
+        progressNotice.classList.add('flex');
+        if (progressText) progressText.textContent = message;
+        setTimeout(function () {
+          button.disabled = false;
+          progressNotice.classList.add('hidden');
+          progressNotice.classList.remove('flex');
+        }, 1800);
+      }
+
+      var btnForce = document.getElementById('btn-force-analysis');
+      if (btnForce) {
+        btnForce.addEventListener('click', function () {
+          simulateAiAction(btnForce, 'Running fresh AI match analysis (10–120 s). Navigation remains active.');
+        });
+      }
+
+      var btnPrepare = document.getElementById('btn-prepare');
+      if (btnPrepare) {
+        btnPrepare.addEventListener('click', function () {
+          simulateAiAction(btnPrepare, 'Generating tailored drafts and fact-checking against profile v2...');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
