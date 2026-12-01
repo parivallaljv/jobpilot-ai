@@ -20,7 +20,7 @@ class Settings(BaseSettings):
     cors_origins: str = "http://localhost:3000"  # comma-separated
     # automation
     scheduler_enabled: bool = False
-    max_analyze_per_run: int = 15
+    max_analyze_per_run: int = 5
     telegram_bot_token: str = ""
     telegram_chat_id: str = ""
     # USD per 1M tokens for cost estimates (set from your provider's price sheet; 0 = unknown)
