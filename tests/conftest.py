@@ -6,7 +6,8 @@ import sys
 import pytest
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "backend"))
-os.environ.setdefault("DATABASE_URL", "sqlite://")
+# Tests must not depend on (or touch) the developer's real .env: env vars override it.
+os.environ.update({"DATABASE_URL": "sqlite://", "APP_PASSWORD": "change-me", "JWT_SECRET": "change-me-test-secret-0123456789abcdef", "ENVIRONMENT": "dev"})
 
 
 class FakeEmbeddings:
