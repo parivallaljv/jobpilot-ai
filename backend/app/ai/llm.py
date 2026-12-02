@@ -16,9 +16,10 @@ def get_llm(strong: bool = False, temperature: float = 0):
     from langchain_google_genai import ChatGoogleGenerativeAI
 
     model = settings.llm_model_strong if strong else settings.llm_model_fast
-    # Fast model (extraction/classification) needs no hidden reasoning: ~88% fewer output tokens in testing.
-    # timeout stays under the Lambda limit so one hung call cannot bill the whole invocation.
-    extra = {} if strong else {"thinking_budget": settings.llm_fast_thinking_budget}
+    # Optional: disable hidden reasoning on the fast model (~88% fewer output tokens on full flash models;
+    # lite models reject the parameter). timeout stays under the Lambda limit so a hung call cannot bill it all.
+    budget = settings.llm_fast_thinking_budget
+    extra = {} if strong or budget is None else {"thinking_budget": budget}
     return ChatGoogleGenerativeAI(
         model=model, google_api_key=settings.google_api_key, temperature=temperature,
         timeout=settings.llm_timeout_s, max_retries=1, **extra,

@@ -7,8 +7,8 @@ class Settings(BaseSettings):
     environment: str = "dev"  # set ENVIRONMENT=production on deploys
     database_url: str = "postgresql+psycopg://jobpilot:jobpilot@localhost:5432/jobpilot"
     google_api_key: str = ""
-    llm_model_fast: str = "gemini-3.5-flash"
-    llm_model_strong: str = "gemini-3.5-flash"
+    llm_model_fast: str = "gemini-3.5-flash-lite"
+    llm_model_strong: str = "gemini-3.1-flash-lite"
     embedding_model: str = "models/gemini-embedding-001"
     chroma_dir: str = "./.chroma"
     app_password: str = "change-me"
@@ -21,7 +21,7 @@ class Settings(BaseSettings):
     # automation
     scheduler_enabled: bool = False
     max_analyze_per_run: int = 5
-    llm_fast_thinking_budget: int = 0
+    llm_fast_thinking_budget: int | None = None  # set 0 only for full flash models; lite models reject it
     llm_timeout_s: int = 150
     telegram_bot_token: str = ""
     telegram_chat_id: str = ""
